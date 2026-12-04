@@ -66,6 +66,7 @@ pub async fn is_write_permission_granted<P: Into<PermissionKey>>(
                 account_id: near_social_account_id.clone(),
                 method_name: "is_write_permission_granted".to_string(),
                 args: near_primitives::types::FunctionArgs::from(function_args.into_bytes()),
+                state_init: None,
             },
         })
         .await
@@ -228,6 +229,7 @@ pub async fn required_deposit(
                     .to_string()
                     .into_bytes(),
                 ),
+                state_init: None,
             },
         })
         .await
