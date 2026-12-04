@@ -18,7 +18,7 @@ url = { version = "2", features = ["serde"] }
 
 near-crypto = "0.39.0-rc.1"
 near-primitives = "0.39.0-rc.1"
-near-jsonrpc-client = { version = "0.23.0", git = "https://github.com/near/near-jsonrpc-client-rs", branch = "chore/update-2.15-draft" }
+near-jsonrpc-client = "0.24.0-rc.1"
 near-jsonrpc-primitives = "0.39.0-rc.1"
 
 near-token = "0.3.0"
