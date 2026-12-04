@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-rc.2](https://github.com/near/near-socialdb-client-rs/compare/v0.18.0-rc.1...v0.18.0-rc.2) - 2026-12-04
+
+### Fixed
+
+- update the release-plz workflow ([#60](https://github.com/near/near-socialdb-client-rs/pull/60))
+
 ## [0.18.0-rc.1](https://github.com/near/near-socialdb-client-rs/compare/v0.17.0...v0.18.0-rc.1) - 2026-12-04
 
 ### Other
