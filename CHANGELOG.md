@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0](https://github.com/near/near-socialdb-client-rs/compare/v0.17.0...v0.18.0) - 2026-12-07
+
+### Fixed
+
+- update the release-plz workflow ([#60](https://github.com/near/near-socialdb-client-rs/pull/60))
+
+### Other
+
+- update to nearcore 0.39.0 ([#66](https://github.com/near/near-socialdb-client-rs/pull/66))
+
 ## [0.18.0-rc.1](https://github.com/near/near-socialdb-client-rs/compare/v0.17.0...v0.18.0-rc.1) - 2026-12-04
 
 ### Other
